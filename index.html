@@ -8,7 +8,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -37,13 +37,11 @@
     <nav class="navbar">
         <div class="container nav-container">
             <div class="logo">
-                <a href="#home" class="logo-box">
-                    <span>S</span>
-                </a>
+                <a href="#home" class="logo-text">S</a>
             </div>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
+                <li><a href="#tech">Tech Stack</a></li>
                 <li><a href="#work">Work</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -83,7 +81,7 @@
                     <div class="hero-image-card">
                          <!-- Conceptual character placeholder matching the vibe -->
                         <div class="avatar-placeholder">
-                            <i class="fa-solid fa-user-astronaut fa-5x" style="color: #a0a4b8;"></i>
+                            <i class="fa-solid fa-user-astronaut fa-5x" style="color: #94a3b8;"></i>
                         </div>
                     </div>
                     
@@ -98,52 +96,197 @@
             </div>
         </section>
 
-        <!-- About Section (Minimalist update) -->
+        <!-- About Section -->
         <section id="about" class="about section">
-            <div class="section-heading">
-                <h2 class="section-title">01. <span>About Me</span></h2>
-                <div class="heading-line"></div>
+            <div class="section-heading-centered">
+                <span class="section-pre-title">__init__</span>
+                <h2 class="section-title">About Me</h2>
             </div>
-            <div class="about-content-wrapper">
-                <div class="about-text">
-                    <p>
-                        I am a dedicated and experienced IT Engineer currently working at Yanbu National Hospital in Saudi Arabia. 
-                        With a strong foundation in managing complex IT infrastructures, maintaining system reliability, and supporting critical hospital operations, I ensure that technology seamlessly empowers healthcare delivery.
-                    </p>
-                    <p>
-                        I specialize in system administration, network troubleshooting, hardware maintenance, and implementing secure, efficient IT solutions tailored to organizational needs.
-                    </p>
-                    <ul class="skills-list">
-                        <li>System Administration</li>
-                        <li>Network Troubleshooting</li>
-                        <li>Hardware Maintenance</li>
-                        <li>Healthcare IT Systems</li>
-                        <li>Technical Support</li>
-                        <li>Infrastructure Setup</li>
-                    </ul>
+            
+            <div class="about-grid">
+                <!-- Left Column -->
+                <div class="about-left">
+                    <h3 class="subsection-title">Current interests</h3>
+                    <div class="interest-badges">
+                        <span class="interest-badge">Healthcare IT</span>
+                        <span class="interest-badge">System Admin</span>
+                        <span class="interest-badge">Network Protocols</span>
+                        <span class="interest-badge">Cloud Infrastructure</span>
+                        <span class="interest-badge">IT Security</span>
+                    </div>
+                    
+                    <div class="about-text">
+                        <p>
+                            I'm an <strong style="color: white; font-weight: 700;">IT Engineer</strong> with experience in managing complex environments, maintaining system reliability, and supporting critical hospital operations. Consistently delivering efficient IT solutions to ensure technology seamlessly empowers healthcare workflows. Check out my work in the <strong style="color: white;">Projects</strong> section.
+                        </p>
+                        <p>
+                            I'm open to <strong style="color: white; font-weight: 700;">Job</strong> opportunities where I can contribute, learn and grow. If you have a role that matches my skills and experience then don't hesitate to contact me.
+                        </p>
+                    </div>
                 </div>
-                <div class="about-image">
-                    <div class="image-box">
-                         <div class="image-overlay"></div>
+                
+                <!-- Right Column -->
+                <div class="about-right">
+                    <h3 class="subsection-title">Currently working on</h3>
+                    <p class="touch-flip">Touch to flip <i class="fa-solid fa-arrow-down" style="font-size: 0.7em;"></i></p>
+                    
+                    <div class="project-cards-container">
+                        <!-- Project Card 1 -->
+                        <div class="project-card">
+                            <div class="project-status">
+                                <span class="status-dot"></span> Active development
+                            </div>
+                            <h4 class="project-title">Yanbu Hospital Network Upgrade</h4>
+                            <p class="project-desc">Leading the deployment of an upgraded robust network infrastructure to support the new electronic health record system.</p>
+                            
+                            <div class="progress-bar-container">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 75%;"></div>
+                                </div>
+                                <span class="progress-text">75%</span>
+                            </div>
+                            
+                            <div class="project-tech-badges">
+                                <span class="tech-badge">Cisco</span>
+                                <span class="tech-badge">Juniper</span>
+                                <span class="tech-badge">VLAN</span>
+                                <span class="tech-badge">Fortinet</span>
+                            </div>
+                        </div>
+
+                         <!-- Project Card 2 -->
+                        <div class="project-card">
+                            <div class="project-status">
+                                <span class="status-dot"></span> Active development
+                            </div>
+                            <h4 class="project-title">Secure Medical Data Archiving</h4>
+                            <p class="project-desc">Implementing an automated secure backup and archiving solution for long-term patient records compliance.</p>
+                            
+                             <!-- Omitted progress bar to show variety as per screenshot pattern -->
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Simplified space for Works / Contact to maintain flow -->
-        <section id="work" class="section">
-             <div class="section-heading">
-                <h2 class="section-title">02. <span>Some Things I've Built</span></h2>
-                <div class="heading-line"></div>
+        <!-- Tech Stack Section -->
+        <section id="tech" class="tech section">
+            <div class="section-heading-centered">
+                <span class="section-pre-title">__repr__</span>
+                <h2 class="section-title">Tech Stack</h2>
             </div>
-            <p style="color: var(--text-secondary);">Project portfolio coming soon...</p>
+            
+            <div class="tech-grid">
+                <!-- Column 1: Infrastructure -->
+                <div class="folder-card">
+                    <div class="folder-header">
+                        <span class="folder-path">~/infrastructure</span>
+                        <i class="fa-solid fa-plus icon-plus"></i>
+                    </div>
+                    <div class="folder-body">
+                        <div class="tree-root">
+                            <i class="fa-solid fa-folder icon-folder"></i> <span>Networking</span>
+                        </div>
+                        <ul class="tree-list">
+                            <li><i class="fa-brands fa-cuttlefish tree-icon"></i> Cisco</li>
+                            <li><i class="fa-solid fa-network-wired tree-icon text-blue"></i> Routing/Switching</li>
+                            <li><i class="fa-solid fa-shield-halved tree-icon text-red"></i> Firewalls (Fortinet)</li>
+                            <li><i class="fa-solid fa-wifi tree-icon text-yellow"></i> Wireless LAN</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Column 2: Systems -->
+                <div class="folder-card">
+                    <div class="folder-header">
+                        <span class="folder-path">~/systems</span>
+                        <i class="fa-solid fa-plus icon-plus"></i>
+                    </div>
+                    <div class="folder-body">
+                        <div class="tree-root">
+                            <i class="fa-solid fa-folder icon-folder"></i> <span>OS & Servers</span>
+                        </div>
+                        <ul class="tree-list">
+                            <li><i class="fa-brands fa-windows tree-icon text-blue"></i> Windows Server</li>
+                            <li><i class="fa-brands fa-linux tree-icon text-orange"></i> Linux</li>
+                            <li><i class="fa-brands fa-microsoft tree-icon text-blue"></i> Active Directory</li>
+                            <li><i class="fa-solid fa-server tree-icon text-green"></i> Virtualization (VMware)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Column 3: Software -->
+                <div class="folder-card">
+                    <div class="folder-header">
+                        <span class="folder-path">~/software</span>
+                        <i class="fa-solid fa-plus icon-plus"></i>
+                    </div>
+                    <div class="folder-body">
+                        <div class="tree-root">
+                            <i class="fa-solid fa-folder icon-folder"></i> <span>Healthcare IT</span>
+                        </div>
+                        <ul class="tree-list">
+                            <li><i class="fa-solid fa-notes-medical tree-icon text-orange"></i> HIS/EHR Platforms</li>
+                            <li><i class="fa-solid fa-database tree-icon text-blue"></i> SQL Database Admin</li>
+                            <li><i class="fa-solid fa-desktop tree-icon text-green"></i> Helpdesk/Support Tooling</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Qualifications Section -->
+        <section id="qualifications" class="qualifications section">
+            <div class="section-heading-centered">
+                <span class="section-pre-title">__len__</span>
+                <h2 class="section-title">Qualifications</h2>
+            </div>
+            
+            <h3 class="timeline-group-title">Education</h3>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-header">
+                        <div class="timeline-date">Jun 2011 – Jun 2016</div>
+                        <div class="timeline-institution">
+                            <div class="institution-logo"><i class="fa-solid fa-graduation-cap"></i></div>
+                            Calicut University
+                        </div>
+                    </div>
+                    <div class="timeline-body">
+                        <p class="timeline-location">Kerala, India</p>
+                        <h4 class="timeline-degree">Bachelor of Technology in Information Technology</h4>
+                        <p class="timeline-specs">Specialisation in Database Management & Computer Networks</p>
+                        <p class="timeline-courses">Relevant Coursework: Network Security, Operating Systems, Server Administration, Software Engineering</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-header">
+                        <div class="timeline-date">Pre 2011</div>
+                        <div class="timeline-institution">
+                            <div class="institution-logo"><i class="fa-solid fa-school"></i></div>
+                            Secondary Education
+                        </div>
+                    </div>
+                    <div class="timeline-body">
+                        <p class="timeline-location">Kerala, India</p>
+                        <h4 class="timeline-degree">Pre-University Science</h4>
+                        <p class="timeline-specs">Focus on Mathematics and Physics</p>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section id="contact" class="contact section">
             <div class="contact-inner" style="text-align: center; max-width: 600px; margin: 0 auto;">
-                <h2 class="title" style="color: var(--accent); font-size: 1rem; letter-spacing: 2px; margin-bottom: 1rem;">03. What's Next?</h2>
-                <h3 style="font-size: 3rem; margin-bottom: 1rem;">Get In Touch</h3>
-                <p style="color: var(--text-secondary); margin-bottom: 2rem;">
+                <h2 class="title" style="color: var(--accent); font-size: 1rem; letter-spacing: 2px; margin-bottom: 1rem; font-family: var(--font-mono);">03. What's Next?</h2>
+                <h3 style="font-size: 3.5rem; margin-bottom: 1rem;">Get In Touch</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 2.5rem; font-size: 1.1rem; max-width: 500px; margin-left: auto; margin-right: auto;">
                     I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
                 </p>
                 <a href="mailto:shihab@example.com" class="btn btn-outline" style="padding: 1rem 2rem;">Say Hello</a>
@@ -151,8 +294,7 @@
         </section>
 
         <footer class="footer">
-            <p>Designed taking inspiration from nauqh.dev</p>
-            <p>Built by Shihabudheen Thankayathil</p>
+            <p>Designed and Built by Shihabudheen Thankayathil</p>
         </footer>
 
     </main>
